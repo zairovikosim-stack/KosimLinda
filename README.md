@@ -1,0 +1,2 @@
+# KosimLinda
+Kenangan kita berdua
